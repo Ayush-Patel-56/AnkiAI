@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary teal palette -->
+    <color name="primary">#00796B</color>
+    <color name="primary_dark">#004D40</color>
+    <color name="primary_light">#E0F2F1</color>
+
+    <!-- Background -->
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+
+    <!-- Divider / borders -->
+    <color name="divider">#E0E0E0</color>
+    <color name="card_border">#E0E0E0</color>
+
+    <!-- Semantic colors -->
+    <color name="error">#D32F2F</color>
+    <color name="success">#388E3C</color>
+    <color name="warning">#F57F17</color>
+
+    <!-- Deck avatar colors -->
+    <color name="avatar_blue">#1565C0</color>
+    <color name="avatar_orange">#E65100</color>
+    <color name="avatar_purple">#6A1B9A</color>
+    <color name="avatar_green">#2E7D32</color>
+    <color name="avatar_teal">#00796B</color>
+    <color name="avatar_red">#C62828</color>
+    <color name="avatar_pink">#AD1457</color>
+    <color name="avatar_indigo">#283593</color>
+
+    <!-- White -->
+    <color name="white">#FFFFFF</color>
+</resources>

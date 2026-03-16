@@ -1,0 +1,13 @@
+*.iml
+.gradle
+local.properties
+.idea
+build/
+/build
+captures/
+.externalNativeBuild
+.cxx
+*.json
+!gradle-wrapper.properties
+!libs.versions.toml
+!proguard-rules.pro

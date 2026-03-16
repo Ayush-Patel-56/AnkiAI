@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AnkiAI</string>
+
+    <!-- Home screen -->
+    <string name="create_cards">Create Cards</string>
+    <string name="create_cards_subtitle">Generate flashcards from text, topic, URL or image</string>
+    <string name="improve_cards">Improve Cards</string>
+    <string name="improve_cards_subtitle">Analyse and improve your existing AnkiDroid decks</string>
+    <string name="recent_decks">Recent decks</string>
+    <string name="view_all">View all</string>
+
+    <!-- Create Cards screen -->
+    <string name="generate_cards">Generate Cards</string>
+    <string name="tip_text">Tip: More detailed notes generate better cards</string>
+    <string name="hint_text">Paste your notes here…</string>
+    <string name="hint_topic">Enter a topic to generate flashcards about…</string>
+    <string name="hint_url">Paste a URL to extract content from…</string>
+    <string name="hint_image">Describe an image or upload one…</string>
+
+    <!-- Review Cards screen -->
+    <string name="review_cards">Review Cards</string>
+    <string name="save_all">Save All</string>
+    <string name="add_to_ankidroid">Add to AnkiDroid</string>
+    <string name="deck_default">Deck: Default</string>
+
+    <!-- Decks screen -->
+    <string name="your_decks">Your Decks</string>
+    <string name="no_decks_title">No Decks Found</string>
+    <string name="no_decks_message">Make sure AnkiDroid is installed and you have created at least one deck.</string>
+
+    <!-- AI Suggestions screen -->
+    <string name="ai_suggestions">AI Suggestions</string>
+    <string name="analysing_deck">Analysing deck…</string>
+    <string name="better_wording">Better Wording</string>
+    <string name="missing_concepts">Missing Concepts</string>
+    <string name="duplicates_found">Duplicates Found</string>
+    <string name="accept">Accept</string>
+    <string name="reject">Reject</string>
+    <string name="add_card">Add Card</string>
+    <string name="merge_cards">Merge Cards</string>
+    <string name="original">ORIGINAL</string>
+    <string name="suggested">SUGGESTED</string>
+    <string name="powered_by">✦ POWERED BY FLASHCARD AI</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_decks">Decks</string>
+    <string name="nav_history">History</string>
+
+    <!-- Labels -->
+    <string name="front">FRONT</string>
+    <string name="back">BACK</string>
+    <string name="due">due</string>
+    <string name="cards">cards</string>
+
+    <!-- Dialogs -->
+    <string name="ankidroid_not_installed">AnkiDroid Not Installed</string>
+    <string name="ankidroid_not_installed_msg">This app requires AnkiDroid to function. Please install it from the Play Store.</string>
+    <string name="install">Install</string>
+    <string name="cancel">Cancel</string>
+    <string name="permission_required">Permission Required</string>
+    <string name="permission_msg">AnkiAI needs permission to access your AnkiDroid database to read and write flashcards.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="edit_card">Edit Card</string>
+    <string name="create_deck">Create New Deck</string>
+    <string name="deck_name_hint">Deck name</string>
+    <string name="create">Create</string>
+
+    <!-- Errors -->
+    <string name="error_generating">Failed to generate cards. Please try again.</string>
+    <string name="error_network">Network error. Check your internet connection.</string>
+    <string name="error_adding">Failed to add some cards to AnkiDroid.</string>
+    <string name="error_empty_input">Please enter some text first.</string>
+</resources>
